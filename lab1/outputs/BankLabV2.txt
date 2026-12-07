@@ -1,0 +1,15 @@
+== run 1
+Before=10000 After=10000 OK
+[checker] sum=9990
+== run 2
+Before=10000 After=10000 OK
+[checker] sum=10000
+== run 3
+[checker] sum=10000
+Before=10000 After=10000 OK
+== run 4
+Before=10000 After=10000 OK
+[checker] sum=10000
+== run 5
+[checker] sum=10000
+Before=10000 After=10000 OK

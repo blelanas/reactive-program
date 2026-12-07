@@ -1,0 +1,15 @@
+== run 1
+Before=10000 After=10000 OK
+[checker] sum=10000
+== run 2
+[checker] sum=10000
+Before=10000 After=10000 OK
+== run 3
+Before=10000 After=10000 OK
+[checker] sum=10000
+== run 4
+Before=10000 After=10070 MONEY LEAKED!
+[checker] sum=10070
+== run 5
+Before=10000 After=10010 MONEY LEAKED!
+[checker] sum=10010
