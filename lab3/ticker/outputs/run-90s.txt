@@ -1,0 +1,46 @@
+t=0.4s  TSLA price=250.93 avg5s=undefined
+t=5.4s  TSLA price=248.04 avg5s=250.06 | MSFT price=421.91 avg5s=419.9 | AAPL price=189.82 avg5s=191.68
+t=10.4s  TSLA price=246.31 avg5s=247.36 | MSFT price=423.7 avg5s=424.71 | AAPL price=187.36 avg5s=186.94
+t=15.4s  TSLA price=247.64 avg5s=245.54 | MSFT price=414.12 avg5s=418.21 | AAPL price=189.57 avg5s=189.27
+t=20.4s  TSLA price=248.47 avg5s=249.52 | MSFT price=402.58 avg5s=406.89 | AAPL price=189.82 avg5s=189.64
+t=25.4s  TSLA price=247.96 avg5s=248.41 | MSFT price=391.28 avg5s=393.91 | AAPL price=192.64 avg5s=191.58
+t=30.4s  TSLA price=248.3 avg5s=247.03 | MSFT price=391.97 avg5s=392.01 | AAPL price=193.16 avg5s=192.4
+t=35.4s  TSLA price=250.02 avg5s=249.91 | MSFT price=395.1 avg5s=393.84 | AAPL price=190.8 avg5s=192.77
+t=40.4s  TSLA price=246.08 avg5s=246.59 | MSFT price=394.7 avg5s=391.72 | AAPL price=189.91 avg5s=190.63
+t=45.4s  TSLA price=240.5 avg5s=243.38 | MSFT price=389.51 avg5s=392.13 | AAPL price=189.9 avg5s=189.48
+t=50.4s  TSLA price=245.62 avg5s=245.42 | MSFT price=385.51 avg5s=388.46 | AAPL price=189.48 avg5s=190.21
+t=55.4s  TSLA price=253.16 avg5s=249.84 | MSFT price=382.11 avg5s=384.19 | AAPL price=189.35 avg5s=189.52
+t=60.2s  ALERT TSLA +3.52% in 60 s (251.07 -> 259.9)
+t=60.3s  ALERT MSFT -9.28% in 60 s (421.45 -> 382.35)
+t=60.4s  TSLA price=258.74 avg5s=255.96 | MSFT price=383.28 avg5s=381.54 | AAPL price=188.75 avg5s=189.62
+t=61.5s  ALERT TSLA +2.39% in 60 s (249.58 -> 255.55)
+t=61.6s  ALERT AAPL -2.18% in 60 s (192.06 -> 187.88)
+t=62.1s  ALERT TSLA +2.51% in 60 s (249.18 -> 255.43)
+t=62.4s  ALERT TSLA +2.12% in 60 s (250.05 -> 255.34)
+t=63.3s  ALERT AAPL -2.58% in 60 s (191.82 -> 186.88)
+t=64.0s  ALERT TSLA +2.09% in 60 s (249.6 -> 254.81)
+t=65.4s  ALERT AAPL -2.21% in 60 s (189.21 -> 185.02)
+t=65.5s  TSLA price=254.05 avg5s=255.35 | MSFT price=370.9 avg5s=377.43 | AAPL price=184.91 avg5s=187.25
+t=66.0s  ALERT TSLA +2.09% in 60 s (247.51 -> 252.69)
+t=66.3s  ALERT TSLA +2.97% in 60 s (247.37 -> 254.72)
+t=66.8s  ALERT AAPL -2.01% in 60 s (186.32 -> 182.57)
+t=67.6s  ALERT AAPL -2.28% in 60 s (186.51 -> 182.26)
+t=69.4s  ALERT TSLA +2.13% in 60 s (247.97 -> 253.24)
+t=70.5s  TSLA price=255.37 avg5s=254.12 | MSFT price=370.04 avg5s=370.5 | AAPL price=179.2 avg5s=182.07
+t=74.6s  ALERT TSLA +2.15% in 60 s (247.32 -> 252.63)
+t=75.5s  TSLA price=251.47 avg5s=253.41 | MSFT price=362.44 avg5s=366.06 | AAPL price=183.53 avg5s=181.02
+t=75.7s  ALERT TSLA +2.14% in 60 s (247.64 -> 252.93)
+t=80.5s  TSLA price=250.01 avg5s=249.43 | MSFT price=354.31 avg5s=358.28 | AAPL price=185.14 avg5s=183.5
+t=85.5s  TSLA price=247.52 avg5s=249.16 | MSFT price=366.32 avg5s=361.13 | AAPL price=187.84 avg5s=185.7
+t=89.0s  ALERT TSLA +2.09% in 60 s (245.31 -> 250.44)
+t=89.2s  ALERT TSLA +2.07% in 60 s (244.34 -> 249.39)
+t=89.6s  ALERT TSLA +2.28% in 60 s (245.56 -> 251.16)
+t=89.9s  ALERT TSLA +2.31% in 60 s (246.08 -> 251.76)
+
+Completed after 90.0 s. Renders per symbol: TSLA=358 (3.98/s), MSFT=358 (3.98/s), AAPL=358 (3.98/s)
+
+why-is-node-running report:
+There are 1 handle(s) keeping the process running.
+
+# TickObject
+(unknown stack trace)

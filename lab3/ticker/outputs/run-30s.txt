@@ -1,0 +1,16 @@
+t=0.4s  AAPL price=188.85 avg5s=undefined
+t=5.4s  AAPL price=183.78 avg5s=186.93 | MSFT price=420.13 avg5s=421.08 | TSLA price=250.15 avg5s=249.88
+t=10.4s  AAPL price=179.45 avg5s=180.41 | MSFT price=415.82 avg5s=420.91 | TSLA price=245.78 avg5s=248.13
+t=15.4s  AAPL price=182.89 avg5s=183.24 | MSFT price=417.08 avg5s=416.89 | TSLA price=244.67 avg5s=245.53
+t=20.4s  AAPL price=179.36 avg5s=180.55 | MSFT price=428.38 avg5s=421.96 | TSLA price=242.75 avg5s=243.76
+t=25.4s  AAPL price=181.9 avg5s=180.91 | MSFT price=417.72 avg5s=424.32 | TSLA price=240.64 avg5s=241.26
+
+Completed after 30.0 s. Renders per symbol: AAPL=119 (3.97/s), MSFT=119 (3.97/s), TSLA=119 (3.97/s)
+
+why-is-node-running report:
+There are 1 handle(s) keeping the process running.
+
+# TickObject
+(unknown stack trace)
+process exited by itself (exit code 0) at t=30.0s
+shell saw exit=0

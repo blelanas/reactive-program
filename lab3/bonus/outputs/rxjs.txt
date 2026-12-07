@@ -1,0 +1,10 @@
+RxJS sensors: 1000 sensors, 10 s tumbling windows, 11 s per rate
+target=10000/s achieved=9989/s cpu=2% maxLag=17ms lastLag=0ms | window1: 99901 events, 145 sensors alerting (e.g. sensor 3: min=50.1 max=59.8 avg=54.7 > 53)
+target=50000/s achieved=49988/s cpu=2% maxLag=12ms lastLag=0ms | window1: 499568 events, 148 sensors alerting (e.g. sensor 3: min=49.9 max=59.9 avg=54.8 > 53)
+target=100000/s achieved=99921/s cpu=3% maxLag=13ms lastLag=0ms | window1: 999983 events, 143 sensors alerting (e.g. sensor 3: min=49.9 max=59.9 avg=54.8 > 53)
+target=200000/s achieved=199820/s cpu=5% maxLag=17ms lastLag=1ms | window1: 1998700 events, 145 sensors alerting (e.g. sensor 3: min=49.9 max=59.9 avg=55.0 > 53)
+target=400000/s achieved=399724/s cpu=9% maxLag=16ms lastLag=2ms | window1: 3999572 events, 144 sensors alerting (e.g. sensor 3: min=49.9 max=59.9 avg=55.0 > 53)
+target=800000/s achieved=799571/s cpu=15% maxLag=13ms lastLag=2ms | window1: 7992553 events, 147 sensors alerting (e.g. sensor 3: min=49.9 max=59.9 avg=54.9 > 53)
+target=1600000/s achieved=1599417/s cpu=25% maxLag=18ms lastLag=3ms | window1: 15992526 events, 138 sensors alerting (e.g. sensor 0: min=50.6 max=60.6 avg=55.7 > 50)
+target=3200000/s achieved=3198046/s cpu=56% maxLag=35ms lastLag=6ms | window1: 31972929 events, 138 sensors alerting (e.g. sensor 0: min=50.6 max=60.6 avg=55.6 > 50)
+target=6400000/s achieved=5765124/s cpu=94% maxLag=1320ms lastLag=1320ms | window1: 69251840 events, 138 sensors alerting (e.g. sensor 0: min=50.6 max=60.6 avg=55.6 > 50)

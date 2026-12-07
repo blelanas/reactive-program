@@ -1,0 +1,2 @@
+WITHOUT share(): setIntervals created=9, cleared after unsubscribe=9, first AAPL price seen by each subscriber: sub3:189.34 sub1:189.56 sub2:190.08
+WITH share()   : setIntervals created=3, cleared after unsubscribe=3, first AAPL price seen by each subscriber: sub1:189.81 sub2:189.81 sub3:189.81

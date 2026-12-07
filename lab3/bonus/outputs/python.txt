@@ -1,0 +1,10 @@
+Python sensors: 1000 sensors, 10 s tumbling windows, 11 s per rate
+target=10000/s achieved=9990/s cpu=2% maxLag=24ms lastLag=0ms | window1: 99984 events, 122 sensors alerting (e.g. sensor 1: min=49.2 max=59.1 avg=54.1 > 51)
+target=50000/s achieved=49949/s cpu=6% maxLag=14ms lastLag=1ms | window1: 499653 events, 122 sensors alerting (e.g. sensor 1: min=49.1 max=59.1 avg=54.1 > 51)
+target=100000/s achieved=99896/s cpu=11% maxLag=15ms lastLag=1ms | window1: 999709 events, 122 sensors alerting (e.g. sensor 1: min=49.1 max=59.1 avg=54.3 > 51)
+target=200000/s achieved=199769/s cpu=19% maxLag=31ms lastLag=2ms | window1: 1997698 events, 124 sensors alerting (e.g. sensor 1: min=49.1 max=59.1 avg=54.1 > 51)
+target=400000/s achieved=399276/s cpu=37% maxLag=61ms lastLag=9ms | window1: 3992830 events, 123 sensors alerting (e.g. sensor 1: min=49.1 max=59.1 avg=54.2 > 51)
+target=800000/s achieved=797746/s cpu=72% maxLag=92ms lastLag=20ms | window1: 7979252 events, 122 sensors alerting (e.g. sensor 1: min=49.1 max=59.1 avg=54.1 > 51)
+target=1200000/s achieved=1034496/s cpu=92% maxLag=1624ms lastLag=1562ms | window1: 10245293 events, 151 sensors alerting (e.g. sensor 14: min=49.6 max=59.6 avg=54.5 > 54)
+target=1600000/s achieved=1060248/s cpu=94% maxLag=4162ms lastLag=4162ms | window1: 10657152 events, 152 sensors alerting (e.g. sensor 14: min=49.6 max=59.6 avg=54.6 > 54)
+target=3200000/s achieved=1200619/s cpu=98% maxLag=11314ms lastLag=11314ms | window1: 13113249 events, 151 sensors alerting (e.g. sensor 14: min=49.6 max=59.6 avg=54.6 > 54)

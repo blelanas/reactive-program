@@ -1,0 +1,21 @@
+{
+  "name": "lab3-reactive",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "test": "tsx --test warmup/*.test.ts ticker/*.test.ts ecommerce/*.test.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "rxjs": "^7.8.2"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "why-is-node-running": "^3.2.3"
+  },
+  "type": "module"
+}

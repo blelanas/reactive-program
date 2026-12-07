@@ -1,0 +1,392 @@
+🚨 t=4s BOT ALERT user=u-bot events in 5 s=51
+
+=== t=5s ===
+events/s=504  revenue(5 min)=1003.18  active sessions(30 s)=312
+top10 (1 min): shoes:73 jacket:25 phone:18 laptop:13 socks:11 jeans:11 desk:11 bag:10 hat:9 charger:9
+funnel: started=316 purchased=14 abandoned=0 conversion=4.4% avg click→cart=1.6s avg cart→purchase=1.3s
+search-as-you-type: "pho" -> [phone, phone case]
+
+=== t=10s ===
+events/s=500  revenue(5 min)=3511  active sessions(30 s)=337
+top10 (1 min): shoes:147 jacket:53 phone:33 laptop:26 bag:20 jeans:19 camera:19 hat:18 socks:18 watch:18
+funnel: started=343 purchased=37 abandoned=0 conversion=10.8% avg click→cart=2.5s avg cart→purchase=3.0s
+search-as-you-type: "sh" -> [shoes, shirt, shorts]
+
+=== t=15s ===
+events/s=510  revenue(5 min)=5724.28  active sessions(30 s)=359
+top10 (1 min): shoes:223 jacket:80 phone:52 laptop:41 jeans:29 watch:29 bag:29 headphones:25 desk:24 socks:23
+funnel: started=368 purchased=59 abandoned=0 conversion=16.0% avg click→cart=3.5s avg cart→purchase=4.4s
+search-as-you-type: "la" -> [laptop, lamp]
+
+=== t=20s ===
+events/s=505  revenue(5 min)=10235.07  active sessions(30 s)=414
+top10 (1 min): shoes:302 jacket:104 phone:72 laptop:59 bag:42 jeans:41 watch:41 socks:33 hat:32 headphones:32
+funnel: started=423 purchased=109 abandoned=0 conversion=25.8% avg click→cart=4.3s avg cart→purchase=7.3s
+search-as-you-type: "jac" -> [jacket]
+
+=== t=25s ===
+events/s=510  revenue(5 min)=14394.62  active sessions(30 s)=462
+top10 (1 min): shoes:377 jacket:124 phone:87 laptop:76 watch:55 bag:55 jeans:49 headphones:42 tv:40 socks:39
+funnel: started=470 purchased=149 abandoned=0 conversion=31.7% avg click→cart=4.5s avg cart→purchase=8.6s
+search-as-you-type: "wat" -> [watch]
+
+=== t=30s ===
+events/s=504  revenue(5 min)=17674.2  active sessions(30 s)=500
+top10 (1 min): shoes:458 jacket:145 phone:111 laptop:90 watch:72 bag:64 jeans:54 headphones:51 socks:48 tv:46
+funnel: started=509 purchased=185 abandoned=0 conversion=36.3% avg click→cart=4.8s avg cart→purchase=9.6s
+search-as-you-type: "pho" -> [phone, phone case]
+
+=== t=35s ===
+events/s=510  revenue(5 min)=22060.65  active sessions(30 s)=535
+top10 (1 min): shoes:539 jacket:163 phone:124 laptop:107 watch:83 bag:79 jeans:60 headphones:59 socks:54 tv:53
+funnel: started=559 purchased=229 abandoned=0 conversion=41.0% avg click→cart=5.4s avg cart→purchase=11.3s
+search-as-you-type: "sh" -> [shoes, shirt, shorts]
+
+=== t=40s ===
+events/s=505  revenue(5 min)=26835.66  active sessions(30 s)=551
+top10 (1 min): shoes:615 jacket:185 phone:142 laptop:122 watch:95 bag:87 headphones:71 jeans:63 socks:62 hat:60
+funnel: started=602 purchased=267 abandoned=0 conversion=44.4% avg click→cart=5.6s avg cart→purchase=12.2s
+search-as-you-type: "la" -> [laptop, lamp]
+
+=== t=45s ===
+events/s=510  revenue(5 min)=30806.63  active sessions(30 s)=573
+top10 (1 min): shoes:703 jacket:212 phone:153 laptop:133 watch:106 bag:97 headphones:85 socks:71 jeans:70 charger:66
+funnel: started=647 purchased=307 abandoned=0 conversion=47.4% avg click→cart=5.7s avg cart→purchase=13.4s
+search-as-you-type: "jac" -> [jacket]
+
+=== t=50s ===
+events/s=505  revenue(5 min)=34840.1  active sessions(30 s)=561
+top10 (1 min): shoes:779 jacket:236 phone:167 laptop:148 watch:121 bag:111 headphones:95 jeans:82 socks:78 charger:73
+funnel: started=694 purchased=346 abandoned=0 conversion=49.9% avg click→cart=6.1s avg cart→purchase=13.9s
+search-as-you-type: "sh" -> [shoes, shirt, shorts]
+
+=== t=55s ===
+events/s=505  revenue(5 min)=39288.14  active sessions(30 s)=564
+top10 (1 min): shoes:858 jacket:255 phone:187 laptop:164 watch:134 bag:118 headphones:109 jeans:96 socks:80 camera:80
+funnel: started=737 purchased=382 abandoned=0 conversion=51.8% avg click→cart=6.3s avg cart→purchase=14.3s
+search-as-you-type: "la" -> [laptop, lamp]
+
+=== t=60s ===
+events/s=510  revenue(5 min)=42430.42  active sessions(30 s)=565
+top10 (1 min): shoes:928 jacket:275 phone:202 laptop:175 watch:144 bag:126 headphones:119 jeans:107 camera:89 socks:87
+funnel: started=778 purchased=422 abandoned=0 conversion=54.2% avg click→cart=6.5s avg cart→purchase=15.2s
+search-as-you-type: "jac" -> [jacket]
+🚨 t=64s BOT ALERT user=u-bot events in 5 s=74
+
+=== t=65s ===
+events/s=510  revenue(5 min)=46948.72  active sessions(30 s)=564
+top10 (1 min): shoes:935 jacket:275 phone:208 laptop:176 watch:149 bag:127 headphones:121 jeans:106 camera:94 keyboard:87
+funnel: started=828 purchased=465 abandoned=0 conversion=56.2% avg click→cart=6.5s avg cart→purchase=15.9s
+search-as-you-type: "wat" -> [watch]
+
+=== t=70s ===
+events/s=509  revenue(5 min)=51252.83  active sessions(30 s)=562
+top10 (1 min): shoes:944 jacket:268 phone:210 laptop:180 watch:154 bag:128 headphones:124 jeans:104 camera:92 tv:87
+funnel: started=867 purchased=503 abandoned=0 conversion=58.0% avg click→cart=6.7s avg cart→purchase=16.2s
+search-as-you-type: "pho" -> [phone, phone case]
+
+=== t=75s ===
+events/s=510  revenue(5 min)=54981.01  active sessions(30 s)=565
+top10 (1 min): shoes:947 jacket:267 phone:214 laptop:178 watch:159 bag:127 headphones:124 jeans:100 camera:97 keyboard:93
+funnel: started=913 purchased=537 abandoned=0 conversion=58.8% avg click→cart=6.8s avg cart→purchase=17.3s
+search-as-you-type: "sh" -> [shoes, shirt, shorts]
+
+=== t=80s ===
+events/s=510  revenue(5 min)=59486.03  active sessions(30 s)=563
+top10 (1 min): shoes:935 jacket:272 phone:207 laptop:172 watch:162 headphones:132 bag:120 jeans:97 camera:96 socks:92
+funnel: started=957 purchased=579 abandoned=0 conversion=60.5% avg click→cart=6.8s avg cart→purchase=17.8s
+search-as-you-type: "la" -> [laptop, lamp]
+
+=== t=85s ===
+events/s=510  revenue(5 min)=63416.7  active sessions(30 s)=555
+top10 (1 min): shoes:932 jacket:273 phone:215 laptop:168 watch:156 headphones:129 bag:115 jeans:102 camera:100 socks:99
+funnel: started=1002 purchased=620 abandoned=0 conversion=61.9% avg click→cart=6.9s avg cart→purchase=18.4s
+search-as-you-type: "jac" -> [jacket]
+
+=== t=90s ===
+events/s=510  revenue(5 min)=66941.86  active sessions(30 s)=566
+top10 (1 min): shoes:939 jacket:276 phone:204 laptop:168 watch:147 headphones:128 bag:116 socks:104 jeans:103 camera:97
+funnel: started=1042 purchased=654 abandoned=0 conversion=62.8% avg click→cart=6.9s avg cart→purchase=18.6s
+search-as-you-type: "wat" -> [watch]
+
+=== t=95s ===
+events/s=504  revenue(5 min)=71391.48  active sessions(30 s)=561
+top10 (1 min): shoes:941 jacket:292 phone:204 laptop:165 watch:148 headphones:130 jeans:111 bag:110 socks:104 camera:104
+funnel: started=1093 purchased=697 abandoned=0 conversion=63.8% avg click→cart=6.9s avg cart→purchase=19.1s
+search-as-you-type: "pho" -> [phone, phone case]
+
+=== t=100s ===
+events/s=510  revenue(5 min)=76294.85  active sessions(30 s)=563
+top10 (1 min): shoes:933 jacket:296 phone:203 laptop:167 watch:146 headphones:133 bag:115 jeans:114 socks:106 camera:105
+funnel: started=1137 purchased=736 abandoned=0 conversion=64.7% avg click→cart=7.0s avg cart→purchase=19.4s
+search-as-you-type: "sh" -> [shoes, shirt, shorts]
+
+=== t=105s ===
+events/s=515  revenue(5 min)=80036.19  active sessions(30 s)=561
+top10 (1 min): shoes:915 jacket:295 phone:214 laptop:170 watch:151 headphones:126 jeans:118 bag:113 socks:104 camera:101
+funnel: started=1181 purchased=778 abandoned=0 conversion=65.9% avg click→cart=7.1s avg cart→purchase=20.0s
+search-as-you-type: "la" -> [laptop, lamp]
+
+=== t=110s ===
+events/s=505  revenue(5 min)=85257.99  active sessions(30 s)=566
+top10 (1 min): shoes:903 jacket:292 phone:214 laptop:168 watch:151 headphones:125 bag:116 jeans:111 socks:107 camera:101
+funnel: started=1227 purchased=816 abandoned=0 conversion=66.5% avg click→cart=7.1s avg cart→purchase=20.4s
+search-as-you-type: "jac" -> [jacket]
+
+=== t=115s ===
+events/s=505  revenue(5 min)=89161.96  active sessions(30 s)=572
+top10 (1 min): shoes:917 jacket:292 phone:208 laptop:168 watch:155 headphones:121 bag:118 socks:115 jeans:109 camera:97
+funnel: started=1274 purchased=864 abandoned=0 conversion=67.8% avg click→cart=7.1s avg cart→purchase=20.7s
+search-as-you-type: "wat" -> [watch]
+
+=== t=120s ===
+events/s=510  revenue(5 min)=93510.21  active sessions(30 s)=568
+top10 (1 min): shoes:919 jacket:294 phone:209 laptop:170 watch:159 bag:123 headphones:121 socks:117 jeans:105 camera:97
+funnel: started=1321 purchased=906 abandoned=0 conversion=68.6% avg click→cart=7.1s avg cart→purchase=21.2s
+search-as-you-type: "la" -> [laptop, lamp]
+🚨 t=124s BOT ALERT user=u-bot events in 5 s=74
+
+=== t=125s ===
+events/s=505  revenue(5 min)=97945.83  active sessions(30 s)=563
+top10 (1 min): shoes:907 jacket:297 phone:206 laptop:176 watch:161 socks:124 bag:123 headphones:119 jeans:99 camera:90
+funnel: started=1360 purchased=941 abandoned=0 conversion=69.2% avg click→cart=7.1s avg cart→purchase=21.4s
+search-as-you-type: "jac" -> [jacket]
+
+=== t=130s ===
+events/s=505  revenue(5 min)=102853.06  active sessions(30 s)=576
+top10 (1 min): shoes:897 jacket:295 phone:209 laptop:168 watch:158 bag:127 socks:123 headphones:117 jeans:105 camera:95
+funnel: started=1422 purchased=999 abandoned=0 conversion=70.3% avg click→cart=7.2s avg cart→purchase=21.7s
+search-as-you-type: "wat" -> [watch]
+
+=== t=135s ===
+events/s=510  revenue(5 min)=107605.55  active sessions(30 s)=579
+top10 (1 min): shoes:908 jacket:289 phone:202 laptop:167 watch:154 bag:129 headphones:122 socks:115 jeans:109 camera:93
+funnel: started=1465 purchased=1036 abandoned=0 conversion=70.7% avg click→cart=7.1s avg cart→purchase=21.9s
+search-as-you-type: "pho" -> [phone, phone case]
+
+=== t=140s ===
+events/s=510  revenue(5 min)=111097  active sessions(30 s)=576
+top10 (1 min): shoes:926 jacket:275 phone:215 laptop:170 watch:150 bag:138 headphones:122 socks:113 jeans:107 camera:91
+funnel: started=1511 purchased=1076 abandoned=0 conversion=71.2% avg click→cart=7.1s avg cart→purchase=21.8s
+search-as-you-type: "sh" -> [shoes, shirt, shorts]
+
+=== t=145s ===
+events/s=505  revenue(5 min)=114398.67  active sessions(30 s)=567
+top10 (1 min): shoes:933 jacket:274 phone:208 laptop:176 watch:149 bag:142 headphones:125 socks:112 jeans:106 hat:92
+funnel: started=1548 purchased=1109 abandoned=0 conversion=71.6% avg click→cart=7.2s avg cart→purchase=21.8s
+search-as-you-type: "la" -> [laptop, lamp]
+
+=== t=150s ===
+events/s=504  revenue(5 min)=118329.99  active sessions(30 s)=566
+top10 (1 min): shoes:930 jacket:274 phone:204 laptop:183 watch:154 bag:140 headphones:126 jeans:116 socks:103 hat:93
+funnel: started=1590 purchased=1149 abandoned=0 conversion=72.3% avg click→cart=7.2s avg cart→purchase=21.8s
+search-as-you-type: "jac" -> [jacket]
+
+=== t=155s ===
+events/s=505  revenue(5 min)=122184.53  active sessions(30 s)=570
+top10 (1 min): shoes:913 jacket:267 phone:203 laptop:185 watch:153 bag:147 headphones:124 jeans:115 socks:106 tv:101
+funnel: started=1631 purchased=1182 abandoned=0 conversion=72.5% avg click→cart=7.2s avg cart→purchase=22.0s
+search-as-you-type: "wat" -> [watch]
+
+=== t=160s ===
+events/s=505  revenue(5 min)=126923.3  active sessions(30 s)=547
+top10 (1 min): shoes:923 jacket:261 phone:202 laptop:182 watch:152 bag:144 jeans:123 headphones:123 socks:102 tv:99
+funnel: started=1670 purchased=1221 abandoned=0 conversion=73.1% avg click→cart=7.2s avg cart→purchase=22.1s
+search-as-you-type: "pho" -> [phone, phone case]
+
+=== t=165s ===
+events/s=504  revenue(5 min)=131114.36  active sessions(30 s)=549
+top10 (1 min): shoes:949 jacket:254 phone:194 laptop:177 watch:148 bag:147 headphones:128 jeans:123 socks:101 tv:96
+funnel: started=1717 purchased=1266 abandoned=0 conversion=73.7% avg click→cart=7.2s avg cart→purchase=22.2s
+search-as-you-type: "sh" -> [shoes, shirt, shorts]
+
+=== t=170s ===
+events/s=510  revenue(5 min)=136081  active sessions(30 s)=553
+top10 (1 min): shoes:950 jacket:254 phone:199 laptop:180 bag:146 watch:142 headphones:128 jeans:122 socks:101 tv:95
+funnel: started=1770 purchased=1316 abandoned=0 conversion=74.4% avg click→cart=7.2s avg cart→purchase=22.3s
+search-as-you-type: "la" -> [laptop, lamp]
+
+=== t=175s ===
+events/s=505  revenue(5 min)=139875.02  active sessions(30 s)=560
+top10 (1 min): shoes:948 jacket:265 phone:207 laptop:172 bag:153 watch:134 headphones:133 jeans:121 socks:96 tv:93
+funnel: started=1807 purchased=1347 abandoned=0 conversion=74.5% avg click→cart=7.2s avg cart→purchase=22.3s
+search-as-you-type: "jac" -> [jacket]
+
+=== t=180s ===
+events/s=510  revenue(5 min)=144382.11  active sessions(30 s)=563
+top10 (1 min): shoes:949 jacket:263 phone:207 laptop:175 bag:150 headphones:130 watch:125 jeans:119 tv:96 socks:93
+funnel: started=1852 purchased=1390 abandoned=0 conversion=75.1% avg click→cart=7.3s avg cart→purchase=22.4s
+search-as-you-type: "wat" -> [watch]
+🚨 t=184s BOT ALERT user=u-bot events in 5 s=74
+
+=== t=185s ===
+events/s=510  revenue(5 min)=148054.6  active sessions(30 s)=559
+top10 (1 min): shoes:974 jacket:248 phone:203 laptop:174 bag:156 headphones:133 watch:124 jeans:123 tv:101 hat:90
+funnel: started=1891 purchased=1425 abandoned=0 conversion=75.4% avg click→cart=7.3s avg cart→purchase=22.6s
+search-as-you-type: "pho" -> [phone, phone case]
+
+=== t=190s ===
+events/s=505  revenue(5 min)=151760.06  active sessions(30 s)=555
+top10 (1 min): shoes:980 jacket:255 phone:190 laptop:181 bag:147 headphones:135 jeans:121 watch:117 tv:92 tablet:90
+funnel: started=1938 purchased=1466 abandoned=0 conversion=75.6% avg click→cart=7.4s avg cart→purchase=22.9s
+search-as-you-type: "sh" -> [shoes, shirt, shorts]
+
+=== t=195s ===
+events/s=510  revenue(5 min)=156163.42  active sessions(30 s)=567
+top10 (1 min): shoes:954 jacket:262 phone:182 laptop:179 bag:154 headphones:127 watch:121 jeans:119 tv:95 tablet:93
+funnel: started=1984 purchased=1511 abandoned=0 conversion=76.2% avg click→cart=7.5s avg cart→purchase=23.0s
+search-as-you-type: "la" -> [laptop, lamp]
+
+=== t=200s ===
+events/s=505  revenue(5 min)=160483.31  active sessions(30 s)=555
+top10 (1 min): shoes:937 jacket:268 laptop:178 phone:173 bag:157 watch:121 jeans:117 headphones:117 tv:99 hat:89
+funnel: started=2028 purchased=1549 abandoned=0 conversion=76.4% avg click→cart=7.5s avg cart→purchase=23.2s
+search-as-you-type: "jac" -> [jacket]
+
+=== t=205s ===
+events/s=510  revenue(5 min)=164452.63  active sessions(30 s)=564
+top10 (1 min): shoes:930 jacket:273 phone:178 laptop:175 bag:159 watch:126 jeans:118 headphones:118 tv:101 tablet:85
+funnel: started=2077 purchased=1596 abandoned=0 conversion=76.8% avg click→cart=7.5s avg cart→purchase=23.1s
+search-as-you-type: "sh" -> [shoes, shirt, shorts]
+
+=== t=210s ===
+events/s=505  revenue(5 min)=168761.15  active sessions(30 s)=560
+top10 (1 min): shoes:923 jacket:273 phone:190 laptop:170 bag:160 watch:125 headphones:117 jeans:116 tv:99 hat:84
+funnel: started=2122 purchased=1637 abandoned=0 conversion=77.1% avg click→cart=7.5s avg cart→purchase=23.2s
+search-as-you-type: "pho" -> [phone, phone case]
+
+=== t=215s ===
+events/s=509  revenue(5 min)=173316.1  active sessions(30 s)=567
+top10 (1 min): shoes:930 jacket:267 phone:201 laptop:174 bag:154 watch:122 headphones:122 jeans:107 tv:95 camera:83
+funnel: started=2165 purchased=1673 abandoned=0 conversion=77.3% avg click→cart=7.4s avg cart→purchase=23.4s
+search-as-you-type: "jac" -> [jacket]
+
+=== t=220s ===
+events/s=505  revenue(5 min)=178620.94  active sessions(30 s)=582
+top10 (1 min): shoes:916 jacket:278 phone:209 laptop:173 bag:154 watch:125 headphones:119 jeans:104 tv:96 camera:88
+funnel: started=2220 purchased=1718 abandoned=0 conversion=77.4% avg click→cart=7.5s avg cart→purchase=23.3s
+search-as-you-type: "wat" -> [watch]
+
+=== t=225s ===
+events/s=510  revenue(5 min)=181781.95  active sessions(30 s)=566
+top10 (1 min): shoes:895 jacket:272 phone:215 laptop:179 bag:159 watch:124 headphones:117 tv:106 jeans:102 socks:89
+funnel: started=2259 purchased=1753 abandoned=0 conversion=77.6% avg click→cart=7.4s avg cart→purchase=23.3s
+search-as-you-type: "pho" -> [phone, phone case]
+
+=== t=230s ===
+events/s=510  revenue(5 min)=185670.05  active sessions(30 s)=564
+top10 (1 min): shoes:901 jacket:270 phone:214 laptop:183 bag:161 watch:128 headphones:121 jeans:114 tv:107 hat:95
+funnel: started=2301 purchased=1792 abandoned=0 conversion=77.9% avg click→cart=7.5s avg cart→purchase=23.4s
+search-as-you-type: "sh" -> [shoes, shirt, shorts]
+
+=== t=235s ===
+events/s=509  revenue(5 min)=190158.76  active sessions(30 s)=567
+top10 (1 min): shoes:888 jacket:261 phone:205 laptop:197 bag:166 watch:128 headphones:121 jeans:112 tv:108 hat:98
+funnel: started=2351 purchased=1836 abandoned=0 conversion=78.1% avg click→cart=7.5s avg cart→purchase=23.5s
+search-as-you-type: "la" -> [laptop, lamp]
+
+=== t=240s ===
+events/s=504  revenue(5 min)=194056.74  active sessions(30 s)=572
+top10 (1 min): shoes:900 jacket:271 phone:208 laptop:190 bag:167 watch:132 jeans:120 headphones:120 tv:109 hat:91
+funnel: started=2395 purchased=1875 abandoned=0 conversion=78.3% avg click→cart=7.5s avg cart→purchase=23.7s
+search-as-you-type: "jac" -> [jacket]
+🚨 t=244s BOT ALERT user=u-bot events in 5 s=74
+
+=== t=245s ===
+events/s=505  revenue(5 min)=198548.91  active sessions(30 s)=571
+top10 (1 min): shoes:884 jacket:290 phone:215 laptop:183 bag:166 watch:130 headphones:122 jeans:118 tv:105 hat:95
+funnel: started=2443 purchased=1921 abandoned=0 conversion=78.6% avg click→cart=7.5s avg cart→purchase=23.6s
+search-as-you-type: "wat" -> [watch]
+
+=== t=250s ===
+events/s=510  revenue(5 min)=202459.86  active sessions(30 s)=550
+top10 (1 min): shoes:866 jacket:293 phone:227 laptop:178 bag:170 watch:134 headphones:120 jeans:113 tv:108 hat:100
+funnel: started=2482 purchased=1961 abandoned=0 conversion=79.0% avg click→cart=7.5s avg cart→purchase=23.8s
+search-as-you-type: "pho" -> [phone, phone case]
+
+=== t=255s ===
+events/s=510  revenue(5 min)=206677.65  active sessions(30 s)=564
+top10 (1 min): shoes:877 jacket:291 phone:237 laptop:181 bag:166 watch:131 headphones:119 jeans:108 tv:104 hat:102
+funnel: started=2527 purchased=1997 abandoned=0 conversion=79.0% avg click→cart=7.5s avg cart→purchase=23.8s
+search-as-you-type: "sh" -> [shoes, shirt, shorts]
+
+=== t=260s ===
+events/s=510  revenue(5 min)=210570.28  active sessions(30 s)=558
+top10 (1 min): shoes:885 jacket:289 phone:234 laptop:184 bag:160 watch:130 headphones:122 jeans:108 hat:103 tv:102
+funnel: started=2558 purchased=2028 abandoned=0 conversion=79.3% avg click→cart=7.5s avg cart→purchase=23.8s
+search-as-you-type: "la" -> [laptop, lamp]
+
+=== t=265s ===
+events/s=505  revenue(5 min)=214026.74  active sessions(30 s)=543
+top10 (1 min): shoes:913 jacket:295 phone:225 laptop:180 bag:158 watch:135 headphones:121 hat:105 jeans:102 tv:102
+funnel: started=2594 purchased=2058 abandoned=0 conversion=79.3% avg click→cart=7.5s avg cart→purchase=23.8s
+search-as-you-type: "jac" -> [jacket]
+
+=== t=270s ===
+events/s=505  revenue(5 min)=218078.23  active sessions(30 s)=538
+top10 (1 min): shoes:912 jacket:300 phone:219 laptop:174 bag:158 watch:137 headphones:127 tv:105 jeans:100 hat:99
+funnel: started=2639 purchased=2095 abandoned=0 conversion=79.4% avg click→cart=7.5s avg cart→purchase=23.9s
+search-as-you-type: "wat" -> [watch]
+
+=== t=275s ===
+events/s=499  revenue(5 min)=222143.1  active sessions(30 s)=536
+top10 (1 min): shoes:904 jacket:313 phone:216 laptop:168 bag:160 watch:147 headphones:125 hat:108 jeans:106 tv:102
+funnel: started=2678 purchased=2139 abandoned=0 conversion=79.9% avg click→cart=7.4s avg cart→purchase=24.0s
+search-as-you-type: "pho" -> [phone, phone case]
+
+=== t=280s ===
+events/s=510  revenue(5 min)=226427.59  active sessions(30 s)=539
+top10 (1 min): shoes:923 jacket:314 phone:217 laptop:163 bag:162 watch:147 headphones:123 hat:112 jeans:107 tv:101
+funnel: started=2729 purchased=2179 abandoned=0 conversion=79.8% avg click→cart=7.5s avg cart→purchase=24.2s
+search-as-you-type: "sh" -> [shoes, shirt, shorts]
+
+=== t=285s ===
+events/s=510  revenue(5 min)=230964.18  active sessions(30 s)=543
+top10 (1 min): shoes:928 jacket:335 phone:217 bag:159 laptop:156 watch:143 headphones:129 hat:113 jeans:108 tv:98
+funnel: started=2774 purchased=2214 abandoned=0 conversion=79.8% avg click→cart=7.5s avg cart→purchase=24.3s
+search-as-you-type: "la" -> [laptop, lamp]
+
+=== t=290s ===
+events/s=510  revenue(5 min)=235003.38  active sessions(30 s)=548
+top10 (1 min): shoes:917 jacket:337 phone:216 bag:150 laptop:144 watch:140 headphones:121 hat:112 jeans:105 tv:100
+funnel: started=2813 purchased=2254 abandoned=0 conversion=80.1% avg click→cart=7.5s avg cart→purchase=24.4s
+search-as-you-type: "jac" -> [jacket]
+
+=== t=295s ===
+events/s=504  revenue(5 min)=240617.68  active sessions(30 s)=561
+top10 (1 min): shoes:907 jacket:335 phone:223 watch:142 bag:142 laptop:139 headphones:117 hat:110 jeans:103 tv:102
+funnel: started=2864 purchased=2306 abandoned=0 conversion=80.5% avg click→cart=7.5s avg cart→purchase=24.4s
+search-as-you-type: "sh" -> [shoes, shirt, shorts]
+
+DONE. heap samples written to ecommerce/outputs/heap.csv
+t_s,heapUsed_MB,heapUsed_afterGC_MB
+10,17.35,16.10
+20,20.66,16.53
+30,19.47,16.80
+40,22.04,17.11
+50,19.47,17.41
+60,19.59,17.60
+70,24.62,17.74
+80,31.25,17.99
+90,31.42,18.21
+100,31.64,18.44
+110,31.70,18.58
+120,31.94,18.65
+130,32.17,18.80
+140,32.36,19.11
+150,32.28,19.28
+160,32.37,19.41
+170,32.84,19.51
+180,32.54,19.62
+190,32.73,19.76
+200,32.97,19.87
+210,33.42,20.02
+220,20.23,19.05
+230,22.05,19.28
+240,22.15,19.50
+250,21.36,19.55
+260,26.58,19.69
+270,26.51,19.86
+280,21.69,19.97
+290,33.07,20.08
+300,23.04,9.32
