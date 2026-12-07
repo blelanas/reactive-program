@@ -1,0 +1,16 @@
+{
+  "name": "lab2",
+  "version": "1.0.0",
+  "description": "RCAP-401 Lab 2 — Async/Await & Promise-Based Programming",
+  "type": "module",
+  "scripts": {
+    "mock": "node crawler/mock-server.js",
+    "test": "node --test \"api-client/test/*.test.js\"",
+    "verify": "node api-client/verify.js",
+    "bonus": "node bonus/server.js"
+  },
+  "devDependencies": {
+    "autocannon": "^8.0.0"
+  },
+  "license": "ISC"
+}
